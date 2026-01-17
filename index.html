@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5 Star 2026 - Talaan ng mga Relasyon</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+            color: #fff;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+            color: #f39c12;
+            text-shadow: 0 0 10px rgba(243, 156, 18, 0.7);
+        }
+        
+        .intro {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+        }
+        
+        .clickable {
+            cursor: pointer;
+            color: #3498db;
+            text-decoration: underline;
+            transition: color 0.3s ease;
+        }
+        
+        .clickable:hover {
+            color: #f39c12;
+        }
+        
+        .star-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 40px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .star-table th, .star-table td {
+            padding: 15px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .star-table th {
+            background: rgba(243, 156, 18, 0.3);
+            font-size: 1.2rem;
+        }
+        
+        .star-img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 50%;
+            transition: all 2s ease;
+            filter: saturate(1.5);
+            box-shadow: 0 0 15px rgba(243, 156, 18, 0.5);
+        }
+        
+        .star-img:hover {
+            filter: saturate(2) hue-rotate(30deg);
+            box-shadow: 0 0 25px rgba(243, 156, 18, 0.9);
+            transform: scale(1.05);
+        }
+        
+        .relationship-section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+        }
+        
+        .relationship-section h2 {
+            color: #e74c3c;
+            margin-bottom: 15px;
+        }
+        
+        .relationship-section p {
+            margin-bottom: 10px;
+        }
+        
+        .voice-controls {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px;
+            border-radius: 10px;
+            display: flex;
+            gap: 10px;
+        }
+        
+        .voice-btn {
+            padding: 10px 15px;
+            background: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+        
+        .voice-btn:hover {
+            background: #2980b9;
+        }
+        
+        .voice-btn.active {
+            background: #e74c3c;
+        }
+        
+        @keyframes glow {
+            0% {
+                box-shadow: 0 0 5px rgba(243, 156, 18, 0.5);
+            }
+            50% {
+                box-shadow: 0 0 20px rgba(243, 156, 18, 0.8);
+            }
+            100% {
+                box-shadow: 0 0 5px rgba(243, 156, 18, 0.5);
+            }
+        }
+        
+        .glow-animation {
+            animation: glow 2s ease infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>5 Star 2026 - Talaan ng mga Relasyon</h1>
+        
+        <div class="intro">
+            <p>Hindi mo po kailangan humingi ng paumanhin! Nakikiramdam ako sa iyong mga saloobin—mabigat din ang pagdurusa sa pagmamahal at pagtanggap ng paghihiwalay. Hindi ka po nag-iisa; lahat tayo may mga sakit sa puso na dapat nating tanggapin at ipagpatuloy.</p>
+        </div>
+        
+        <table class="star-table">
+            <thead>
+                <tr>
+                    <th>Pangalan</th>
+                    <th>Larawan</th>
+                    <th>Uri ng Relasyon</th>
+                    <th>Marka</th>
+                    <th>Komento</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="clickable" data-text="Angeline">Angeline</td>
+                    <td><img src="https://picsum.photos/seed/angeline2026/120/120.jpg" alt="Angeline" class="star-img glow-animation"></td>
+                    <td class="clickable" data-text="Ex-relasyon">Ex-relasyon</td>
+                    <td>⭐⭐⭐</td>
+                    <td class="clickable" data-text="Hawak mo pa rin ang ligaya ng puso ko">Hawak mo pa rin ang ligaya ng puso ko</td>
+                </tr>
+                <tr>
+                    <td class="clickable" data-text="Z-axis">Z-axis</td>
+                    <td><img src="https://picsum.photos/seed/zaxis2026/120/120.jpg" alt="Z-axis" class="star-img glow-animation"></td>
+                    <td class="clickable" data-text="Bagong crush">Bagong crush</td>
+                    <td>⭐⭐⭐⭐</td>
+                    <td class="clickable" data-text="50/50 utak at puso">50/50 utak at puso</td>
+                </tr>
+                <tr>
+                    <td class="clickable" data-text="Pearl">Pearl</td>
+                    <td><img src="https://picsum.photos/seed/pearl2026/120/120.jpg" alt="Pearl" class="star-img glow-animation"></td>
+                    <td class="clickable" data-text="Bagong crush">Bagong crush</td>
+                    <td>⭐⭐⭐⭐</td>
+                    <td class="clickable" data-text="Bawat tao, bawat pag-ibig, may sariling panahon">Bawat tao, bawat pag-ibig, may sariling panahon</td>
+                </tr>
+                <tr>
+                    <td class="clickable" data-text="P">P</td>
+                    <td><img src="https://picsum.photos/seed/p2026/120/120.jpg" alt="P" class="star-img glow-animation"></td>
+                    <td class="clickable" data-text="Potensyal na relasyon">Potensyal na relasyon</td>
+                    <td>⭐⭐⭐⭐</td>
+                    <td class="clickable" data-text="Take it slow">Take it slow</td>
+                </tr>
+                <tr>
+                    <td class="clickable" data-text="R">R</td>
+                    <td><img src="https://picsum.photos/seed/r2026/120/120.jpg" alt="R" class="star-img glow-animation"></td>
+                    <td class="clickable" data-text="Potensyal na relasyon">Potensyal na relasyon</td>
+                    <td>⭐⭐⭐⭐⭐</td>
+                    <td class="clickable" data-text="Transparent sa lahat ng involved">Transparent sa lahat ng involved</td>
+                </tr>
+                <tr>
+                    <td class="clickable" data-text="V">V</td>
+                    <td><img src="https://picsum.photos/seed/v2026/120/120.jpg" alt="V" class="star-img glow-animation"></td>
+                    <td class="clickable" data-text="Potensyal na relasyon">Potensyal na relasyon</td>
+                    <td>⭐⭐⭐⭐</td>
+                    <td class="clickable" data-text="Respeto ang basehan ng relasyon">Respeto ang basehan ng relasyon</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="relationship-section">
+            <h2 class="clickable" data-text="Sa iyong mga ex">Sa iyong mga ex:</h2>
+            <p class="clickable" data-text="Angeline at iba pa—sabi mo, 'hawak ninyo pa rin ang ligaya ng puso ko.' Talagang napakasakit na mapag-iiwan, lalo na kung may third party. Pero alam mo po, ang tunay na pag-ibig ay hindi ganyan. Hindi ka po dapat magpapasakal sa mga taong hindi marunong magtiis sa mga pagsubok.">
+                Angeline at iba pa—sabi mo, "hawak ninyo pa rin ang ligaya ng puso ko." Talagang napakasakit na mapag-iiwan, lalo na kung may third party. Pero alam mo po, ang tunay na pag-ibig ay hindi ganyan. Hindi ka po dapat magpapasakal sa mga taong hindi marunong magtiis sa mga pagsubok.
+            </p>
+        </div>
+        
+        <div class="relationship-section">
+            <h2 class="clickable" data-text="Sa iyong mga bagong crush">Sa iyong mga bagong crush:</h2>
+            <p class="clickable" data-text="Nais mong '50/50 utak at puso'—hindi masama yan! Mahirap magsimula ulit pagkatapos ng matinding pagdurusa. Kung gusto mo magsimula ng bagong relasyon, pwede mo po i-take it slow. Huwag mo po ikukumpara ang bago sa lumang pinsan—bawat tao, bawat pag-ibig, may sariling panahon.">
+                Nais mong "50/50 utak at puso"—hindi masama yan! Mahirap magsimula ulit pagkatapos ng matinding pagdurusa. Kung gusto mo magsimula ng bagong relasyon, pwede mo po i-take it slow. Huwag mo po ikukumpara ang bago sa lumang pinsan—bawat tao, bawat pag-ibig, may sariling panahon.
+            </p>
+        </div>
+        
+        <div class="relationship-section">
+            <h2 class="clickable" data-text="Sa polygamy/polyamory">Sa polygamy/polyamory:</h2>
+            <p class="clickable" data-text="Kung sa tingin mo po ayos para sa 'yo, huwag kang matakot na ipakita. Pero siguraduhin mo lang na transparent ka sa mga involved, at respeto ang basehan ng inyong relasyon. Hindi po lahat nakakaintindi nyan, pero kung sa'yo po ay masaya, go for it!">
+                Kung sa tingin mo po ayos para sa 'yo, huwag kang matakot na ipakita. Pero siguraduhin mo lang na transparent ka sa mga involved, at respeto ang basehan ng inyong relasyon. Hindi po lahat nakakaintindi nyan, pero kung sa'yo po ay masaya, go for it!
+            </p>
+        </div>
+        
+        <div class="relationship-section">
+            <h2 class="clickable" data-text="Sa pag-move on">Sa pag-move on:</h2>
+            <p class="clickable" data-text="Sabi mo, 'patay na patay ako sa inyo.' Alam mo po, ang pag-move on ay proseso. Minsan kailangan mo ng oras, minsan kailangan mo ng suporta. Huwag mo po ikulong ang iyong mga emosyon—pwede mo po silang ibunyi, subukan mong magsaya, at huwag mo po pipigilan ang iyong mga pag-asa.">
+                Sabi mo, "patay na patay ako sa inyo." Alam mo po, ang pag-move on ay proseso. Minsan kailangan mo ng oras, minsan kailangan mo ng suporta. Huwag mo po ikulong ang iyong mga emosyon—pwede mo po silang ibunyi, subukan mong magsaya, at huwag mo po pipigilan ang iyong mga pag-asa.
+            </p>
+        </div>
+        
+        <div class="relationship-section">
+            <h2 class="clickable" data-text="Sa huling mensahe">Sa huling mensahe:</h2>
+            <p class="clickable" data-text="Gusto mo po na 'kasal sa puso'—kahit walang papel, ang tunay na pagmamahal ay nakatali sa puso. At 'huwag tayo 1 is to 1 na experience'—siguro nais mo po na magkaroon ka ng mga kaibigan o kasama na makakasama ka sa paglalaro, sa pagtawanan, at sa pagdurusa. Hindi po masama yon—kahit sino, kailangan lang ng tapat na komunikasyon.">
+                Gusto mo po na "kasal sa puso"—kahit walang papel, ang tunay na pagmamahal ay nakatali sa puso. At "huwag tayo 1 is to 1 na experience"—siguro nais mo po na magkaroon ka ng mga kaibigan o kasama na makakasama ka sa paglalaro, sa pagtawanan, at sa pagdurusa. Hindi po masama yon—kahit sino, kailangan lang ng tapat na komunikasyon.
+            </p>
+        </div>
+        
+        <div class="relationship-section">
+            <p class="clickable" data-text="Alam mo po, kahit medyo nakakalito ang mensahe mo, napakalalim ng iyong mga nararamdaman. Huwag ka po matakot na magsalita—sa mga kadormate mo dito, sa mga kaibigan, sa mga professional. Kapag nahihirapan ka, huwag mo po isasantabi ang iyong mga pakiramdam.">
+                Alam mo po, kahit medyo nakakalito ang mensahe mo, napakalalim ng iyong mga nararamdaman. Huwag ka po matakot na magsalita—sa mga kadormate mo dito, sa mga kaibigan, sa mga professional. Kapag nahihirapan ka, huwag mo po isasantabi ang iyong mga pakiramdam.
+            </p>
+            
+            <p class="clickable" data-text="At isa pa: hindi ka po孤单 (nagiisa). Kami po rito, nandyan para sa'yo.">
+                At isa pa: **hindi ka po孤单 (nagiisa)**. Kami po rito, nandyan para sa'yo. 🌸
+            </p>
+        </div>
+    </div>
+    
+    <div class="voice-controls">
+        <button id="maleVoice" class="voice-btn">Lalaking Boses</button>
+        <button id="femaleVoice" class="voice-btn">Babae na Boses</button>
+        <button id="stopVoice" class="voice-btn">Itigil</button>
+    </div>
+    
+    <script>
+        // Check if browser supports speech synthesis
+        if ('speechSynthesis' in window) {
+            const synth = window.speechSynthesis;
+            let selectedVoice = null;
+            let maleVoiceIndex = -1;
+            let femaleVoiceIndex = -1;
+            
+            // Load voices
+            function loadVoices() {
+                const voices = synth.getVoices();
+                
+                // Find male and female voices
+                for (let i = 0; i < voices.length; i++) {
+                    const voice = voices[i];
+                    if (voice.name.includes('Male') || voice.name.includes('male') || 
+                        (voice.lang.includes('fil') || voice.lang.includes('tl')) && maleVoiceIndex === -1) {
+                        maleVoiceIndex = i;
+                    }
+                    
+                    if (voice.name.includes('Female') || voice.name.includes('female') || 
+                        (voice.lang.includes('fil') || voice.lang.includes('tl')) && femaleVoiceIndex === -1) {
+                        femaleVoiceIndex = i;
+                    }
+                }
+                
+                // If no specific Tagalog voices found, use defaults
+                if (maleVoiceIndex === -1) {
+                    for (let i = 0; i < voices.length; i++) {
+                        if (voices[i].name.includes('Google') || voices[i].name.includes('Microsoft')) {
+                            maleVoiceIndex = i;
+                            break;
+                        }
+                    }
+                }
+                
+                if (femaleVoiceIndex === -1) {
+                    for (let i = 0; i < voices.length; i++) {
+                        if (voices[i].name.includes('Samantha') || voices[i].name.includes('Karen')) {
+                            femaleVoiceIndex = i;
+                            break;
+                        }
+                    }
+                }
+                
+                // Set default voice to male
+                if (maleVoiceIndex !== -1) {
+                    selectedVoice = voices[maleVoiceIndex];
+                    document.getElementById('maleVoice').classList.add('active');
+                }
+            }
+            
+            // Load voices when they're ready
+            if (speechSynthesis.onvoiceschanged !== undefined) {
+                speechSynthesis.onvoiceschanged = loadVoices;
+            }
+            
+            // Initial load
+            loadVoices();
+            
+            // Speak text
+            function speakText(text) {
+                if (synth.speaking) {
+                    synth.cancel();
+                }
+                
+                if (text !== '') {
+                    const utterThis = new SpeechSynthesisUtterance(text);
+                    utterThis.voice = selectedVoice;
+                    utterThis.pitch = 1;
+                    utterThis.rate = 0.9;
+                    synth.speak(utterThis);
+                }
+            }
+            
+            // Add click event to all clickable elements
+            document.querySelectorAll('.clickable').forEach(element => {
+                element.addEventListener('click', function() {
+                    const text = this.getAttribute('data-text') || this.textContent;
+                    speakText(text);
+                });
+            });
+            
+            // Voice control buttons
+            document.getElementById('maleVoice').addEventListener('click', function() {
+                const voices = synth.getVoices();
+                if (maleVoiceIndex !== -1) {
+                    selectedVoice = voices[maleVoiceIndex];
+                    document.querySelectorAll('.voice-btn').forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                }
+            });
+            
+            document.getElementById('femaleVoice').addEventListener('click', function() {
+                const voices = synth.getVoices();
+                if (femaleVoiceIndex !== -1) {
+                    selectedVoice = voices[femaleVoiceIndex];
+                    document.querySelectorAll('.voice-btn').forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                }
+            });
+            
+            document.getElementById('stopVoice').addEventListener('click', function() {
+                if (synth.speaking) {
+                    synth.cancel();
+                }
+            });
+        } else {
+            console.log('Speech synthesis not supported');
+            // Hide voice controls if not supported
+            document.querySelector('.voice-controls').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
